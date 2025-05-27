@@ -26,3 +26,4 @@ permalink: /ai-experts/freelancejobhunting.html
 
 - [NS Inhuurdesk](https://www.werkenbijns.nl/inhuur)
 - [Booking Talent Community](https://booking.talent-community.com/)
+- [De Publieke Partner (overheid)](https://depubliekepartner.nl/)
