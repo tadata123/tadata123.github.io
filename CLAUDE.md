@@ -111,6 +111,7 @@ Additional brand colours:
 ## Git workflow
 - `main` — protected, live site (GitHub Pages deploys from here)
 - Feature branches per task — one branch per worktree
+- Branch naming: `feat/short-description`, `fix/short-description`, etc. — always with a forward slash, never a plus sign, no `worktree-` prefix
 - All work happens on feature branches; never commit directly to `main`
 - Each feature branch becomes a PR; Erik reviews the diff and merges
 - Commit messages: imperative mood, conventional commits prefix (feat:, fix:, docs:, style:, chore:)
