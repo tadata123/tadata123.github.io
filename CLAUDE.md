@@ -74,7 +74,11 @@ Additional brand colours:
 - **Gray** — tooling, platform, lowest abstraction level; background and structural
 - **Purple** — fourth categorical dimension; blends with blue; used for governance or a fourth domain when blue/yellow/green are taken
 - **Red/orange → yellow → green** — bad/medium/good for status, risk, and ratings
-- These rules apply to callouts, badges, blog post tags, and data visualisations on the site
+
+**Scope of these rules:**
+- In **diagrams**: Yellow = AI/ML concepts; Blue = Data. These are the primary semantic signals.
+- On the **website**: Blue is used for navigation and primary branding/styling — not as a categorical "data" signal. Do not apply the diagram semantics to general UI components (service cards, section headings, etc.).
+- The full semantic colour system needs a proper review to clarify which rules apply where. See `TODO.md`.
 
 ### Typography
 - **Headings:** Plus Jakarta Sans (Google Fonts)
@@ -83,8 +87,8 @@ Additional brand colours:
 
 ### Design language
 - **Navigation:** horizontal top navbar — collapses to hamburger on mobile; no sidebar
-- Active nav item: filled navy pill or bold underline; inactive items in mid blue, lighter weight
-- Ice blue (`#CFE4F7`) used as a decorative accent band on the hero section only — echoes the slide aesthetic without fighting mobile layouts
+- Nav bar background: ice blue (`#CFE4F7`) with a steel blue (`#86A1BA`) bottom border — translates the PowerPoint slide sidebar into a horizontal top bar
+- Active nav item: filled navy pill with white text; inactive items in navy (`#0F3C66`) — medium blue (#2079CC) was specified but navy is used instead for WCAG AA contrast on the ice-blue background
 - The presentation sidebar (ice blue strip, navy line icons, active state = filled navy circle with white icon, steel blue right border) is a reference for active/inactive state styling, not a pattern to replicate on the web
 - Navy (`#0F3C66`) for headings and primary text
 - Mid blue (`#2079CC`) for links and interactive elements
