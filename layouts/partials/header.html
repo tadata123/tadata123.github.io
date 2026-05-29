@@ -1,0 +1,30 @@
+<header class="site-header" x-data="{ open: false }">
+  <nav class="nav">
+    <a href="/" class="nav__logo">
+      <span class="nav__logo-name">Erik Jan de Vries</span>
+      <span class="nav__logo-tagline">AI &amp; MLOps Consultant</span>
+    </a>
+
+    <button
+      class="nav__toggle"
+      aria-label="Toggle navigation"
+      :aria-expanded="open"
+      @click="open = !open"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <ul class="nav__menu" :class="{ 'nav__menu--open': open }">
+      {{ range .Site.Menus.main }}
+      <li class="nav__item">
+        <a
+          href="{{ .URL }}"
+          class="nav__link{{ if or (eq $.RelPermalink .URL) (and $.IsHome (eq .URL "/")) }} nav__link--active{{ end }}"
+        >{{ .Name }}</a>
+      </li>
+      {{ end }}
+    </ul>
+  </nav>
+</header>

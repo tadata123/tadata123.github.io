@@ -1,0 +1,534 @@
+// ─── Variables ──────────────────────────────────────────────────────────────
+
+// Blue ramp — primary
+$navy:        #0F3C66;
+$blue-medium: #2079CC;
+$blue-mid:    #70AEE8;
+$blue-ice:    #CFE4F7;
+$steel-blue:  #86A1BA;
+$dark-blue:   #2C5C8C;
+
+// Yellow ramp — secondary (AI/ML)
+$yellow-dark:   #EDC810;
+$yellow-medium: #F4DE6E;
+$yellow-light:  #F9EBA0;
+$yellow-lightest: #FCF5D4;
+
+// Accent
+$amber: #FBAE40;
+$coral: #F26B43;
+
+// Gray ramp — neutral
+$gray-dark:     #666666;
+$gray-medium:   #969696;
+$gray-light:    #C8C8C8;
+$gray-lightest: #E6E6E6;
+
+$white: #FFFFFF;
+$black: #000000;
+
+// Typography
+$font-heading: 'Plus Jakarta Sans', sans-serif;
+$font-body:    'Inter', sans-serif;
+
+// Layout
+$nav-height:   72px;
+$max-width:    1200px;
+$bp-md:        768px;
+$bp-lg:        1024px;
+
+// ─── Reset & Base ────────────────────────────────────────────────────────────
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: $font-body;
+  font-size: 1rem;
+  line-height: 1.65;
+  color: $navy;
+  background: $white;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: $font-heading;
+  color: $navy;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+p + p { margin-top: 1rem; }
+
+a {
+  color: $blue-medium;
+  text-decoration: none;
+  transition: color 0.2s ease;
+
+  &:hover { color: $navy; }
+}
+
+img, svg { display: block; }
+
+ul { list-style: none; }
+
+// ─── Layout helpers ──────────────────────────────────────────────────────────
+
+.container {
+  max-width: $max-width;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+
+  @media (min-width: $bp-lg) { padding: 0 2rem; }
+}
+
+.section {
+  padding: 5rem 0;
+
+  &--alt { background: $gray-lightest; }
+
+  &__heading {
+    font-size: clamp(1.75rem, 3vw, 2.25rem);
+    margin-bottom: 0.75rem;
+  }
+
+  &__subheading {
+    font-size: 1.1rem;
+    color: $gray-dark;
+    max-width: 56ch;
+    margin-bottom: 3rem;
+  }
+
+  &__cta {
+    margin-top: 3rem;
+    text-align: center;
+  }
+}
+
+// ─── Buttons ─────────────────────────────────────────────────────────────────
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.75rem;
+  border-radius: 6px;
+  font-family: $font-heading;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  text-decoration: none;
+  border: 2px solid transparent;
+
+  &--primary {
+    background: $amber;
+    color: $navy;
+    border-color: $amber;
+
+    &:hover {
+      background: darken($amber, 8%);
+      border-color: darken($amber, 8%);
+      color: $navy;
+      box-shadow: 0 4px 16px rgba($amber, 0.4);
+    }
+  }
+
+  &--outline {
+    background: transparent;
+    color: $white;
+    border-color: rgba($white, 0.6);
+
+    &:hover {
+      background: rgba($white, 0.1);
+      border-color: $white;
+      color: $white;
+    }
+  }
+
+  &--secondary {
+    background: transparent;
+    color: $blue-medium;
+    border-color: $blue-medium;
+
+    &:hover {
+      background: $blue-medium;
+      color: $white;
+    }
+  }
+}
+
+// ─── Navigation ──────────────────────────────────────────────────────────────
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: $white;
+  border-bottom: 1px solid $gray-lightest;
+  box-shadow: 0 1px 4px rgba($navy, 0.06);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: $nav-height;
+  max-width: $max-width;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+
+  @media (min-width: $bp-lg) { padding: 0 2rem; }
+}
+
+.nav__logo {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  line-height: 1.2;
+
+  &:hover { text-decoration: none; }
+}
+
+.nav__logo-name {
+  font-family: $font-heading;
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: $navy;
+}
+
+.nav__logo-tagline {
+  font-size: 0.72rem;
+  font-weight: 400;
+  color: $blue-mid;
+  letter-spacing: 0.02em;
+}
+
+.nav__menu {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+
+  @media (max-width: $bp-md - 1) {
+    display: none;
+    position: absolute;
+    top: $nav-height;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    background: $white;
+    border-bottom: 1px solid $gray-lightest;
+    padding: 0.75rem 1.5rem 1.25rem;
+    box-shadow: 0 4px 16px rgba($navy, 0.1);
+    gap: 0;
+
+    &.nav__menu--open { display: flex; }
+  }
+}
+
+.nav__item {
+  @media (max-width: $bp-md - 1) {
+    border-bottom: 1px solid $gray-lightest;
+
+    &:last-child { border-bottom: none; }
+  }
+}
+
+.nav__link {
+  display: block;
+  padding: 0.45rem 0.85rem;
+  border-radius: 6px;
+  font-family: $font-heading;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: $blue-medium;
+  text-decoration: none;
+  transition: background 0.15s ease, color 0.15s ease;
+
+  &:hover {
+    color: $navy;
+    background: $blue-ice;
+    text-decoration: none;
+  }
+
+  &--active {
+    background: $navy;
+    color: $white;
+    font-weight: 600;
+
+    &:hover {
+      background: $dark-blue;
+      color: $white;
+    }
+  }
+
+  @media (max-width: $bp-md - 1) {
+    padding: 0.75rem 0.5rem;
+    border-radius: 0;
+  }
+}
+
+.nav__toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 40px;
+  height: 40px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 6px;
+  transition: background 0.15s ease;
+
+  &:hover { background: $blue-ice; }
+
+  span {
+    display: block;
+    width: 22px;
+    height: 2px;
+    background: $navy;
+    border-radius: 2px;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+  }
+
+  @media (max-width: $bp-md - 1) { display: flex; }
+}
+
+// ─── Hero ─────────────────────────────────────────────────────────────────────
+
+.hero {
+  position: relative;
+  background: $navy;
+  overflow: hidden;
+  padding: 6rem 0 5rem;
+
+  @media (min-width: $bp-md) { padding: 8rem 0 6rem; }
+}
+
+.hero__accent-band {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, $blue-ice 0%, $blue-mid 50%, $amber 100%);
+}
+
+.hero__inner {
+  position: relative;
+  z-index: 1;
+}
+
+.hero__content {
+  max-width: 680px;
+}
+
+.hero__eyebrow {
+  font-family: $font-heading;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: $blue-mid;
+  margin-bottom: 1.25rem;
+}
+
+.hero__heading {
+  font-family: $font-heading;
+  font-size: clamp(2.4rem, 5vw, 3.5rem);
+  font-weight: 800;
+  color: $white;
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+}
+
+.hero__subheading {
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  color: rgba($white, 0.8);
+  max-width: 54ch;
+  margin-bottom: 2.5rem;
+  line-height: 1.7;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+}
+
+// ─── Services grid ───────────────────────────────────────────────────────────
+
+.services-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+
+  @media (min-width: $bp-md)  { grid-template-columns: repeat(2, 1fr); }
+  @media (min-width: $bp-lg)  { grid-template-columns: repeat(4, 1fr); }
+}
+
+.service-card {
+  background: $white;
+  border: 1px solid $gray-lightest;
+  border-top: 3px solid $blue-mid;
+  border-radius: 8px;
+  padding: 1.75rem 1.5rem;
+  transition: border-top-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+
+  &:hover {
+    border-top-color: $amber;
+    box-shadow: 0 8px 24px rgba($navy, 0.1);
+    transform: translateY(-2px);
+  }
+
+  &__icon {
+    color: $blue-medium;
+    margin-bottom: 1.25rem;
+  }
+
+  &__title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+    color: $navy;
+  }
+
+  &__body {
+    font-size: 0.9rem;
+    color: $gray-dark;
+    line-height: 1.65;
+  }
+}
+
+// ─── About teaser ─────────────────────────────────────────────────────────────
+
+.about-teaser__inner {
+  max-width: 760px;
+}
+
+.about-teaser__content {
+  h2 { margin-bottom: 1.25rem; }
+
+  p {
+    color: $gray-dark;
+    font-size: 1.05rem;
+    margin-bottom: 1rem;
+  }
+
+  .btn { margin-top: 1.5rem; }
+}
+
+// ─── CTA section ──────────────────────────────────────────────────────────────
+
+.cta-section {
+  background: $dark-blue;
+
+  &__inner {
+    text-align: center;
+    max-width: 640px;
+    margin: 0 auto;
+  }
+
+  &__heading {
+    font-size: clamp(1.75rem, 3vw, 2.25rem);
+    color: $white;
+    margin-bottom: 1rem;
+  }
+
+  &__body {
+    color: rgba($white, 0.8);
+    font-size: 1.05rem;
+    margin-bottom: 2rem;
+  }
+}
+
+// ─── Footer ───────────────────────────────────────────────────────────────────
+
+.site-footer {
+  background: $navy;
+  color: rgba($white, 0.75);
+  padding: 3rem 0 0;
+}
+
+.footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 2rem;
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid rgba($white, 0.12);
+
+  @media (min-width: $bp-md) {
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.footer__brand {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.footer__name {
+  font-family: $font-heading;
+  font-weight: 700;
+  font-size: 1rem;
+  color: $white;
+}
+
+.footer__tagline {
+  font-size: 0.8rem;
+  color: $blue-mid;
+}
+
+.footer__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.5rem;
+}
+
+.footer__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  font-size: 0.88rem;
+  color: rgba($white, 0.7);
+  text-decoration: none;
+  transition: color 0.15s ease, background 0.15s ease;
+
+  &:hover {
+    color: $white;
+    background: rgba($white, 0.08);
+  }
+
+  svg { flex-shrink: 0; }
+}
+
+.footer__social {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.footer__bottom {
+  padding: 1.25rem 0;
+  text-align: center;
+
+  p {
+    font-size: 0.8rem;
+    color: rgba($white, 0.4);
+  }
+}
