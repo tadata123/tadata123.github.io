@@ -85,6 +85,11 @@ Additional brand colours:
 - **Body:** Inter (Google Fonts)
 - Load both via a single Google Fonts CSS link — no local font files
 
+### Design reference material
+- Slide exports from the PowerPoint brand template are stored in `_reference/` at the repo root
+- Read these images to understand the visual language before making design decisions
+- `_reference/` is gitignored from Hugo output; the files are tracked in git for session continuity
+
 ### Design language
 - **Navigation:** horizontal top navbar — collapses to hamburger on mobile; no sidebar
 - Nav bar background: ice blue (`#CFE4F7`) with a steel blue (`#86A1BA`) bottom border — translates the PowerPoint slide sidebar into a horizontal top bar
