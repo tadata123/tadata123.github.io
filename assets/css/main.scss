@@ -171,9 +171,8 @@ ul { list-style: none; }
   position: sticky;
   top: 0;
   z-index: 100;
-  background: $white;
-  border-bottom: 1px solid $gray-lightest;
-  box-shadow: 0 1px 4px rgba($navy, 0.06);
+  background: $blue-ice;
+  border-bottom: 2px solid $steel-blue;
 }
 
 .nav {
@@ -207,7 +206,7 @@ ul { list-style: none; }
 .nav__logo-tagline {
   font-size: 0.72rem;
   font-weight: 400;
-  color: $blue-mid;
+  color: $dark-blue;
   letter-spacing: 0.02em;
 }
 
@@ -224,8 +223,8 @@ ul { list-style: none; }
     right: 0;
     flex-direction: column;
     align-items: stretch;
-    background: $white;
-    border-bottom: 1px solid $gray-lightest;
+    background: $blue-ice;
+    border-bottom: 2px solid $steel-blue;
     padding: 0.75rem 1.5rem 1.25rem;
     box-shadow: 0 4px 16px rgba($navy, 0.1);
     gap: 0;
@@ -236,7 +235,7 @@ ul { list-style: none; }
 
 .nav__item {
   @media (max-width: $bp-md - 1) {
-    border-bottom: 1px solid $gray-lightest;
+    border-bottom: 1px solid rgba($navy, 0.1);
 
     &:last-child { border-bottom: none; }
   }
@@ -249,13 +248,13 @@ ul { list-style: none; }
   font-family: $font-heading;
   font-size: 0.9rem;
   font-weight: 500;
-  color: $blue-medium;
+  color: $navy;
   text-decoration: none;
   transition: background 0.15s ease, color 0.15s ease;
 
   &:hover {
     color: $navy;
-    background: $blue-ice;
+    background: rgba($navy, 0.1);
     text-decoration: none;
   }
 
@@ -290,7 +289,7 @@ ul { list-style: none; }
   border-radius: 6px;
   transition: background 0.15s ease;
 
-  &:hover { background: $blue-ice; }
+  &:hover { background: rgba($navy, 0.1); }
 
   span {
     display: block;
@@ -307,30 +306,21 @@ ul { list-style: none; }
 // ─── Hero ─────────────────────────────────────────────────────────────────────
 
 .hero {
-  position: relative;
-  background: $navy;
-  overflow: hidden;
+  background: $white;
   padding: 6rem 0 5rem;
+  border-bottom: 1px solid $gray-lightest;
 
   @media (min-width: $bp-md) { padding: 8rem 0 6rem; }
 }
 
-.hero__accent-band {
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 4px;
-  background: linear-gradient(90deg, $blue-ice 0%, $blue-mid 50%, $amber 100%);
-}
-
 .hero__inner {
-  position: relative;
-  z-index: 1;
+  // intentionally empty — container handles layout
 }
 
 .hero__content {
   max-width: 680px;
+  padding-left: 1.5rem;
+  border-left: 4px solid $steel-blue;
 }
 
 .hero__eyebrow {
@@ -339,7 +329,7 @@ ul { list-style: none; }
   font-weight: 600;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: $blue-mid;
+  color: $blue-medium;
   margin-bottom: 1.25rem;
 }
 
@@ -347,14 +337,14 @@ ul { list-style: none; }
   font-family: $font-heading;
   font-size: clamp(2.4rem, 5vw, 3.5rem);
   font-weight: 800;
-  color: $white;
+  color: $navy;
   line-height: 1.1;
-  margin-bottom: 1.5rem;
+  margin-bottom: 1rem;
 }
 
 .hero__subheading {
-  font-size: clamp(1rem, 2vw, 1.2rem);
-  color: rgba($white, 0.8);
+  font-size: clamp(1rem, 2vw, 1.15rem);
+  color: $gray-dark;
   max-width: 54ch;
   margin-bottom: 2.5rem;
   line-height: 1.7;
