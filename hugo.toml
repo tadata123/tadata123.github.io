@@ -1,4 +1,8 @@
 baseURL = "/"
+
+[markup]
+  [markup.highlight]
+    style = "github"
 title = "Erik Jan de Vries — AI & MLOps Consultant"
 enableGitInfo = true
 locale = "en-us"
@@ -7,6 +11,7 @@ locale = "en-us"
   description = "Independent AI & MLOps consultant helping teams build reliable ML systems in production."
   author = "Erik Jan de Vries"
   linkedin = "https://www.linkedin.com/in/erikjandevries/"
+  formspree = ""
 
 [[menus.main]]
   name = "Home"

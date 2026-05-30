@@ -1,0 +1,25 @@
+{{ define "main" }}
+
+<article class="section">
+  <div class="container">
+
+    <header class="post-header">
+      <a href="/blog/" class="post-header__back">← All posts</a>
+      <time class="post-header__date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time>
+      <h1 class="post-header__title">{{ .Title }}</h1>
+      {{ with .Description }}<p class="post-header__description">{{ . }}</p>{{ end }}
+      {{ if .Params.tags }}
+      <div class="post-header__tags">
+        {{ range .Params.tags }}<span class="tag">{{ . }}</span>{{ end }}
+      </div>
+      {{ end }}
+    </header>
+
+    <div class="prose">
+      {{ .Content }}
+    </div>
+
+  </div>
+</article>
+
+{{ end }}

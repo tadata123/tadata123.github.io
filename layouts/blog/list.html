@@ -1,0 +1,59 @@
+{{ define "main" }}
+
+<section class="page-hero">
+  <div class="container">
+    <div class="page-hero__content">
+      <p class="hero__eyebrow">Blog</p>
+      <h1 class="page-hero__heading">Thoughts on ML &amp; MLOps</h1>
+      <p class="page-hero__intro">
+        Practical writing on machine learning engineering, MLOps, and building AI systems
+        that work reliably in production.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    {{ if .Pages }}
+    <div class="post-list">
+      {{ range .Pages }}
+      <article class="post-card">
+        <time class="post-card__date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time>
+        <h2 class="post-card__title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+        {{ with .Description }}<p class="post-card__description">{{ . }}</p>{{ end }}
+        <a href="{{ .RelPermalink }}" class="post-card__link">Read more →</a>
+      </article>
+      {{ end }}
+    </div>
+    {{ else }}
+    <div class="empty-state">
+      <p class="empty-state__message">Posts are on their way. In the meantime, here is my writing on Medium.</p>
+      <ul class="medium-links">
+        <li>
+          <a href="https://erikjandevries.medium.com/when-and-how-jupyter-notebooks-fail-and-what-to-use-instead-a52c27dbaa4c" target="_blank" rel="noopener noreferrer">When and how Jupyter Notebooks fail — and what to use instead</a>
+          <span class="medium-links__year">2024</span>
+        </li>
+        <li>
+          <a href="https://erikjandevries.medium.com/empowering-efficiency-building-a-self-service-platform-for-analytics-9a28349ea0c6" target="_blank" rel="noopener noreferrer">Empowering Efficiency: Building a Self-Service Platform for Analytics</a>
+          <span class="medium-links__year">2024</span>
+        </li>
+        <li>
+          <a href="https://erikjandevries.medium.com/the-power-of-mlops-eccdef9ef5f6" target="_blank" rel="noopener noreferrer">The Power of MLOps: Benefits for Business Leaders and Managers</a>
+          <span class="medium-links__year">2024</span>
+        </li>
+        <li>
+          <a href="https://erikjandevries.medium.com/defining-machine-learning-and-mlops-d2b0e8325959" target="_blank" rel="noopener noreferrer">Defining Machine Learning and MLOps</a>
+          <span class="medium-links__year">2024</span>
+        </li>
+        <li>
+          <a href="https://medium.com/bigdatarepublic/data-science-is-boring-1756a7be1899" target="_blank" rel="noopener noreferrer">Data science is boring</a>
+          <span class="medium-links__year">2020</span>
+        </li>
+      </ul>
+    </div>
+    {{ end }}
+  </div>
+</section>
+
+{{ end }}

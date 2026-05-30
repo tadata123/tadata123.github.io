@@ -449,6 +449,493 @@ ul { list-style: none; }
   }
 }
 
+// ─── Page hero (inner pages) ─────────────────────────────────────────────────
+
+.page-hero {
+  background: $white;
+  padding: 4rem 0 3rem;
+  border-bottom: 1px solid $gray-lightest;
+
+  @media (min-width: $bp-md) { padding: 5rem 0 4rem; }
+
+  &__content {
+    max-width: 680px;
+    padding-left: 1.5rem;
+    border-left: 4px solid $steel-blue;
+  }
+
+  &__heading {
+    font-family: $font-heading;
+    font-size: clamp(2rem, 4vw, 2.75rem);
+    font-weight: 800;
+    color: $navy;
+    line-height: 1.1;
+    margin-bottom: 1rem;
+  }
+
+  &__intro {
+    font-size: 1.05rem;
+    color: $gray-dark;
+    max-width: 60ch;
+    line-height: 1.7;
+  }
+}
+
+// ─── About page ──────────────────────────────────────────────────────────────
+
+.about-bio {
+  max-width: 760px;
+
+  &--narrow { max-width: 640px; }
+
+  h2 { margin-bottom: 1.25rem; }
+
+  p {
+    font-size: 1.05rem;
+    color: $gray-dark;
+    margin-bottom: 1rem;
+  }
+
+  strong { color: $navy; }
+}
+
+.highlights {
+  border-left: 3px solid $blue-ice;
+  padding-left: 1.5rem;
+  margin-top: 2rem;
+}
+
+.highlight-item {
+  display: flex;
+  gap: 1.5rem;
+  align-items: baseline;
+  padding: 1rem 0;
+  border-bottom: 1px solid $gray-lightest;
+
+  &:last-child { border-bottom: none; }
+
+  &__year {
+    font-family: $font-heading;
+    font-weight: 700;
+    font-size: 0.85rem;
+    color: $blue-medium;
+    min-width: 2.5rem;
+    letter-spacing: 0.02em;
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+
+  &__title {
+    color: $navy;
+    font-size: 0.95rem;
+  }
+
+  &__client {
+    font-size: 0.85rem;
+    color: $gray-medium;
+  }
+}
+
+.education-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.education-item {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+
+  &__degree {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.25rem 0.6rem;
+    background: $navy;
+    color: $white;
+    font-family: $font-heading;
+    font-weight: 700;
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+    border-radius: 4px;
+    flex-shrink: 0;
+    margin-top: 0.2rem;
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+
+    strong {
+      color: $navy;
+      font-size: 1rem;
+    }
+
+    span {
+      font-size: 0.9rem;
+      color: $gray-dark;
+    }
+  }
+}
+
+// ─── Services full page ───────────────────────────────────────────────────────
+
+.services-grid--3col {
+  @media (min-width: $bp-lg) { grid-template-columns: repeat(3, 1fr); }
+}
+
+.engagement-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+
+  @media (min-width: $bp-md) { grid-template-columns: repeat(3, 1fr); }
+}
+
+.engagement-card {
+  background: $white;
+  border: 1px solid $gray-lightest;
+  border-top: 3px solid $amber;
+  border-radius: 8px;
+  padding: 1.75rem 1.5rem;
+
+  &__title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: $navy;
+    margin-bottom: 0.75rem;
+  }
+
+  &__body {
+    font-size: 0.9rem;
+    color: $gray-dark;
+    line-height: 1.65;
+  }
+}
+
+// ─── Blog post — single ───────────────────────────────────────────────────────
+
+.post-header {
+  max-width: 720px;
+  margin-bottom: 3rem;
+
+  &__back {
+    display: inline-block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: $blue-medium;
+    margin-bottom: 1.5rem;
+
+    &:hover { color: $navy; }
+  }
+
+  &__date {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: $gray-medium;
+    margin-bottom: 0.75rem;
+  }
+
+  &__title {
+    font-size: clamp(1.75rem, 4vw, 2.5rem);
+    line-height: 1.2;
+    margin-bottom: 1rem;
+  }
+
+  &__description {
+    font-size: 1.1rem;
+    color: $gray-dark;
+    line-height: 1.65;
+    margin-bottom: 1.25rem;
+  }
+
+  &__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+}
+
+.tag {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  background: $blue-ice;
+  color: $navy;
+  font-size: 0.78rem;
+  font-weight: 600;
+  font-family: $font-heading;
+  border-radius: 4px;
+  letter-spacing: 0.02em;
+}
+
+// ─── Prose ────────────────────────────────────────────────────────────────────
+
+.prose {
+  max-width: 720px;
+
+  h2 {
+    font-size: 1.45rem;
+    margin-top: 2.5rem;
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid $gray-lightest;
+  }
+
+  h3 {
+    font-size: 1.15rem;
+    margin-top: 2rem;
+    margin-bottom: 0.5rem;
+  }
+
+  p {
+    color: $gray-dark;
+    line-height: 1.8;
+    margin-bottom: 1.25rem;
+    font-size: 1rem;
+  }
+
+  ul, ol {
+    color: $gray-dark;
+    line-height: 1.8;
+    margin-bottom: 1.25rem;
+    padding-left: 1.5rem;
+
+    li { margin-bottom: 0.4rem; }
+  }
+
+  ul { list-style: disc; }
+  ol { list-style: decimal; }
+
+  strong { color: $navy; font-weight: 700; }
+  em { font-style: italic; }
+
+  a { color: $blue-medium; &:hover { color: $navy; } }
+
+  code:not(pre code) {
+    background: $blue-ice;
+    color: $navy;
+    padding: 0.15em 0.4em;
+    border-radius: 3px;
+    font-size: 0.875em;
+    font-family: 'Menlo', 'Monaco', 'Consolas', monospace;
+  }
+
+  .highlight {
+    margin: 1.75rem 0;
+    border-radius: 8px;
+    border: 1px solid $gray-light;
+    overflow: hidden;
+
+    pre {
+      margin: 0;
+      padding: 1.25rem 1.5rem;
+      overflow-x: auto;
+      font-size: 0.875rem;
+      line-height: 1.65;
+      font-family: 'Menlo', 'Monaco', 'Consolas', monospace;
+    }
+  }
+}
+
+// ─── Blog listing ─────────────────────────────────────────────────────────────
+
+.post-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  max-width: 720px;
+}
+
+.post-card {
+  &__date {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: $gray-medium;
+    margin-bottom: 0.4rem;
+  }
+
+  &__title {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+
+    a {
+      color: $navy;
+      &:hover { color: $blue-medium; }
+    }
+  }
+
+  &__description {
+    font-size: 0.95rem;
+    color: $gray-dark;
+    line-height: 1.65;
+    margin-bottom: 0.75rem;
+  }
+
+  &__link {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: $blue-medium;
+
+    &:hover { color: $navy; }
+  }
+}
+
+.empty-state {
+  max-width: 720px;
+
+  &__message {
+    font-size: 1.05rem;
+    color: $gray-dark;
+    margin-bottom: 2rem;
+  }
+}
+
+.medium-links {
+  display: flex;
+  flex-direction: column;
+
+  li {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    padding: 0.875rem 0;
+    border-bottom: 1px solid $gray-lightest;
+
+    &:first-child { border-top: 1px solid $gray-lightest; }
+  }
+
+  a {
+    font-size: 0.95rem;
+    color: $blue-medium;
+    flex: 1;
+
+    &:hover { color: $navy; }
+  }
+
+  &__year {
+    font-size: 0.8rem;
+    color: $gray-medium;
+    white-space: nowrap;
+    font-family: $font-heading;
+    font-weight: 600;
+  }
+}
+
+// ─── Contact page ─────────────────────────────────────────────────────────────
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 4rem;
+
+  @media (min-width: $bp-md) { grid-template-columns: 3fr 2fr; }
+}
+
+.contact-section__heading {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: $navy;
+  margin-bottom: 1.5rem;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.contact-form-wrap {
+  &__notice {
+    font-size: 1.05rem;
+    color: $gray-dark;
+    line-height: 1.7;
+  }
+}
+
+.form {
+  &__group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  &__label {
+    font-family: $font-heading;
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: $navy;
+    letter-spacing: 0.02em;
+  }
+
+  &__input,
+  &__textarea {
+    padding: 0.65rem 0.875rem;
+    border: 1.5px solid $gray-light;
+    border-radius: 6px;
+    font-family: $font-body;
+    font-size: 0.95rem;
+    color: $navy;
+    background: $white;
+    width: 100%;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+
+    &:focus {
+      outline: none;
+      border-color: $blue-medium;
+      box-shadow: 0 0 0 3px rgba($blue-medium, 0.12);
+    }
+
+    &::placeholder { color: $gray-light; }
+  }
+
+  &__textarea {
+    resize: vertical;
+    min-height: 160px;
+  }
+}
+
+.contact-info {
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  &__label {
+    font-family: $font-heading;
+    font-weight: 600;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: $gray-medium;
+  }
+
+  &__value {
+    font-size: 0.95rem;
+    color: $navy;
+  }
+}
+
 // ─── Footer ───────────────────────────────────────────────────────────────────
 
 .site-footer {
