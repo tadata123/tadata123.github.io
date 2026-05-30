@@ -126,7 +126,7 @@ Additional brand colours:
 - Commit messages: imperative mood, conventional commits prefix (feat:, fix:, docs:, style:, chore:)
 
 ## Agent behaviour
-- Work freely within the current feature branch
+- **At the start of every session, create a feature branch in a new worktree before touching any files.** Use `git worktree add ../worktrees/<branch> -b <branch>` and work exclusively from that directory. Never work directly on `main`.
 - Do not commit to or push `main` under any circumstances
 - Do not push feature branches without being asked
 - Before starting any task touching more than 3 files, briefly state what you plan to do (2–3 sentences max) — then proceed without waiting unless it is a destructive operation
