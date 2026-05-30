@@ -4,150 +4,53 @@
   <div class="container">
     <div class="page-hero__content">
       <p class="hero__eyebrow">Services</p>
-      <h1 class="page-hero__heading">What I offer</h1>
-      <p class="page-hero__intro">
-        End-to-end MLOps consulting — from platform architecture and cloud delivery to team
-        enablement and Generative AI integration. Hands-on, pragmatic, and focused on outcomes.
-      </p>
+      <h1 class="page-hero__heading">{{ .Title }}</h1>
+      <p class="page-hero__intro">{{ .Params.intro }}</p>
     </div>
   </div>
 </section>
 
+{{ with .Params.services }}
 <section class="section">
   <div class="container">
     <h2 class="section__heading">Core services</h2>
     <p class="section__subheading">Delivered hands-on, from first principles to production.</p>
     <div class="services-grid services-grid--3col">
-
+      {{ range . }}
       <article class="service-card">
         <div class="service-card__icon" aria-hidden="true">
-          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="2" y="3" width="20" height="14" rx="2"/>
-            <path d="M8 21h8M12 17v4"/>
-          </svg>
+          {{ partial (printf "icons/%s.html" .icon) . }}
         </div>
-        <h3 class="service-card__title">MLOps Platform Design</h3>
-        <p class="service-card__body">
-          Architecture and implementation of ML platforms on Azure ML and GCP Vertex AI —
-          model registries, training pipelines, and serving infrastructure built to scale.
-          Terraform-based IaC and RBAC from day one.
-        </p>
+        <h3 class="service-card__title">{{ .title }}</h3>
+        <p class="service-card__body">{{ .body }}</p>
       </article>
-
-      <article class="service-card">
-        <div class="service-card__icon" aria-hidden="true">
-          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/>
-            <path d="M6 9v1a2 2 0 0 0 2 2h8a2 2 0 0 1 2 2v1"/>
-            <path d="M6 9v6"/>
-          </svg>
-        </div>
-        <h3 class="service-card__title">ML Pipelines &amp; CI/CD</h3>
-        <p class="service-card__body">
-          Containerised, reproducible ML pipelines with automated training, evaluation, and
-          deployment. CI/CD templates with Azure DevOps, GitHub Actions, or Cloud Build —
-          so your data science team can ship models without a release bottleneck.
-        </p>
-      </article>
-
-      <article class="service-card">
-        <div class="service-card__icon" aria-hidden="true">
-          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
-          </svg>
-        </div>
-        <h3 class="service-card__title">Model Monitoring &amp; Lifecycle</h3>
-        <p class="service-card__body">
-          Drift detection, data quality checks, and alerting so you know when models degrade
-          before your users do. MLflow-based experiment tracking and model registry to keep
-          the full model lifecycle under control.
-        </p>
-      </article>
-
-      <article class="service-card">
-        <div class="service-card__icon" aria-hidden="true">
-          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9z"/>
-          </svg>
-        </div>
-        <h3 class="service-card__title">Cloud Infrastructure</h3>
-        <p class="service-card__body">
-          Cloud-native delivery on Microsoft Azure and Google Cloud Platform — networking,
-          storage, identity, and access provisioned with Terraform and aligned with enterprise
-          security requirements. On-premise deployments also supported.
-        </p>
-      </article>
-
-      <article class="service-card">
-        <div class="service-card__icon" aria-hidden="true">
-          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6z"/>
-          </svg>
-        </div>
-        <h3 class="service-card__title">Generative AI &amp; RAG</h3>
-        <p class="service-card__body">
-          Pragmatic LLM integration — RAG pipelines with OpenAI and Qdrant, document
-          processing APIs with Azure OpenAI, prompt engineering, and evaluation frameworks.
-          Designed for enterprise workflows, not just demos.
-        </p>
-      </article>
-
-      <article class="service-card">
-        <div class="service-card__icon" aria-hidden="true">
-          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
-            <circle cx="9" cy="7" r="4"/>
-            <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
-          </svg>
-        </div>
-        <h3 class="service-card__title">Team Enablement</h3>
-        <p class="service-card__body">
-          Training, workshops, and coaching that help data science teams adopt MLOps best
-          practices and own their production systems with confidence. Delivered as structured
-          workshops or embedded alongside a project.
-        </p>
-      </article>
-
+      {{ end }}
     </div>
   </div>
 </section>
+{{ end }}
 
+{{ with .Params.engagements }}
 <section class="section section--alt">
   <div class="container">
     <h2 class="section__heading">How we can work together</h2>
     <p class="section__subheading">Engagements are scoped to your situation — no fixed packages.</p>
     <div class="engagement-grid">
+      {{ range . }}
       <div class="engagement-card">
-        <h3 class="engagement-card__title">Hands-on delivery</h3>
-        <p class="engagement-card__body">
-          Embedded in your team as a senior engineer or architect — building the platform,
-          writing the code, and shipping models alongside your data scientists.
-        </p>
+        <h3 class="engagement-card__title">{{ .title }}</h3>
+        <p class="engagement-card__body">{{ .body }}</p>
       </div>
-      <div class="engagement-card">
-        <h3 class="engagement-card__title">Architecture &amp; review</h3>
-        <p class="engagement-card__body">
-          A structured deep dive into your existing MLOps setup — identifying gaps, risks,
-          and quick wins, with a clear roadmap for where to go next.
-        </p>
-      </div>
-      <div class="engagement-card">
-        <h3 class="engagement-card__title">Workshops &amp; training</h3>
-        <p class="engagement-card__body">
-          Hands-on sessions on Generative AI, MLOps best practices, and platform tooling —
-          designed to accelerate adoption across technical and non-technical teams alike.
-        </p>
-      </div>
+      {{ end }}
     </div>
   </div>
 </section>
+{{ end }}
 
 <section class="cta-section section">
   <div class="container cta-section__inner">
     <h2 class="cta-section__heading">Ready to get started?</h2>
-    <p class="cta-section__body">
-      Let's talk about your project. I'm available for new engagements.
-    </p>
+    <p class="cta-section__body">Let's talk about your project. I'm available for new engagements.</p>
     <a href="/contact/" class="btn btn--primary">Get in touch</a>
   </div>
 </section>

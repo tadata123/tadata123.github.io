@@ -1,4 +1,22 @@
 ---
 title: "Blog"
 description: "Thoughts on ML engineering, MLOps, and building AI systems that work reliably in production."
+intro: "Practical writing on machine learning engineering, MLOps, and building AI systems that work reliably in production."
+empty_message: "Posts are on their way. In the meantime, here is my writing on Medium."
+external_articles:
+  - title: "When and how Jupyter Notebooks fail — and what to use instead"
+    url: "https://erikjandevries.medium.com/when-and-how-jupyter-notebooks-fail-and-what-to-use-instead-a52c27dbaa4c"
+    year: "2024"
+  - title: "Empowering Efficiency: Building a Self-Service Platform for Analytics"
+    url: "https://erikjandevries.medium.com/empowering-efficiency-building-a-self-service-platform-for-analytics-9a28349ea0c6"
+    year: "2024"
+  - title: "The Power of MLOps: Benefits for Business Leaders and Managers"
+    url: "https://erikjandevries.medium.com/the-power-of-mlops-eccdef9ef5f6"
+    year: "2024"
+  - title: "Defining Machine Learning and MLOps"
+    url: "https://erikjandevries.medium.com/defining-machine-learning-and-mlops-d2b0e8325959"
+    year: "2024"
+  - title: "Data science is boring"
+    url: "https://medium.com/bigdatarepublic/data-science-is-boring-1756a7be1899"
+    year: "2020"
 ---

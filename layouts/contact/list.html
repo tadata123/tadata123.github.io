@@ -4,11 +4,8 @@
   <div class="container">
     <div class="page-hero__content">
       <p class="hero__eyebrow">Contact</p>
-      <h1 class="page-hero__heading">Get in touch</h1>
-      <p class="page-hero__intro">
-        Available for consulting engagements, architecture reviews, and workshops.
-        Let's talk about how I can help your team.
-      </p>
+      <h1 class="page-hero__heading">{{ .Title }}</h1>
+      <p class="page-hero__intro">{{ .Params.intro }}</p>
     </div>
   </div>
 </section>
@@ -41,15 +38,23 @@
       {{ end }}
     </div>
 
+    {{ with .Params.contact_items }}
     <div class="contact-info">
       <h2 class="contact-section__heading">Contact details</h2>
       <ul class="contact-info__list">
+        {{ range . }}
         <li class="contact-info__item">
-          <span class="contact-info__label">LinkedIn</span>
-          <span class="contact-info__value"><a href="https://linkedin.com/in/erikjandevries" target="_blank" rel="noopener noreferrer">linkedin.com/in/erikjandevries</a></span>
+          <span class="contact-info__label">{{ .label }}</span>
+          <span class="contact-info__value">
+            {{ if .url -}}
+            <a href="{{ .url }}"{{ if .external }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ .value }}</a>
+            {{- else }}{{ .value }}{{ end }}
+          </span>
         </li>
+        {{ end }}
       </ul>
     </div>
+    {{ end }}
 
   </div>
 </section>
