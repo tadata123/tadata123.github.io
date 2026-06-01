@@ -4,10 +4,10 @@
   <div class="container hero__inner">
     <div class="hero__content">
       <p class="hero__eyebrow">Independent AI &amp; MLOps Consultant</p>
-      <h1 class="hero__heading">Building ML systems<br>that stay in production</h1>
+      <h1 class="hero__heading">From Data &amp; AI strategy<br>to production ML systems</h1>
       <p class="hero__subheading">
-        I help data teams bridge the gap between model experiments and reliable,
-        scalable production systems — so your ML investments actually deliver value.
+        I help organisations define their Data &amp; AI direction and build the platforms,
+        pipelines, and services to deliver it — hands-on, pragmatic, and focused on outcomes.
       </p>
       <div class="hero__actions">
         <a href="/services/" class="btn btn--primary">See my services</a>
@@ -21,61 +21,49 @@
   <div class="container">
     <h2 class="section__heading">What I do</h2>
     <p class="section__subheading">
-      End-to-end MLOps consulting — from platform architecture to production readiness.
+      Strategy and hands-on delivery across the full AI &amp; MLOps spectrum.
     </p>
     <div class="services-grid">
       <article class="service-card">
         <div class="service-card__icon" aria-hidden="true">
-          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="2" y="3" width="20" height="14" rx="2"/>
-            <path d="M8 21h8M12 17v4"/>
-          </svg>
+          {{ partial "icons/strategy.html" . }}
+        </div>
+        <h3 class="service-card__title">Data &amp; AI Strategy</h3>
+        <p class="service-card__body">
+          Assessing capabilities, defining a roadmap, and aligning stakeholders —
+          translating AI ambition into a workable plan your organisation can act on.
+        </p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-card__icon" aria-hidden="true">
+          {{ partial "icons/monitor.html" . }}
         </div>
         <h3 class="service-card__title">MLOps Platform Design</h3>
         <p class="service-card__body">
-          Architecture and implementation of ML platforms — feature stores, model registries,
-          training pipelines, and serving infrastructure that scales.
+          Architecture and implementation of ML platforms on Azure ML and GCP Vertex AI —
+          model registries, training pipelines, and serving infrastructure built to scale.
         </p>
       </article>
 
       <article class="service-card">
         <div class="service-card__icon" aria-hidden="true">
-          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
-          </svg>
+          {{ partial "icons/star.html" . }}
         </div>
-        <h3 class="service-card__title">Model Monitoring &amp; Observability</h3>
+        <h3 class="service-card__title">Generative AI &amp; RAG</h3>
         <p class="service-card__body">
-          Drift detection, data quality checks, and alerting so you know when your models
-          degrade before your users do.
+          Pragmatic LLM integration — RAG pipelines, document processing APIs, prompt engineering,
+          and evaluation frameworks designed for enterprise workflows.
         </p>
       </article>
 
       <article class="service-card">
         <div class="service-card__icon" aria-hidden="true">
-          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="3"/>
-            <path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/>
-          </svg>
-        </div>
-        <h3 class="service-card__title">LLM &amp; AI Systems</h3>
-        <p class="service-card__body">
-          Pragmatic LLM integration — RAG pipelines, prompt engineering, evaluation frameworks,
-          and cost-aware deployment for production AI applications.
-        </p>
-      </article>
-
-      <article class="service-card">
-        <div class="service-card__icon" aria-hidden="true">
-          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
-            <circle cx="9" cy="7" r="4"/>
-            <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
-          </svg>
+          {{ partial "icons/people.html" . }}
         </div>
         <h3 class="service-card__title">Team Enablement</h3>
         <p class="service-card__body">
-          Training, coaching, and process design that helps data science teams adopt MLOps
+          Training, workshops, and coaching that help data science teams adopt MLOps
           practices and own their production systems with confidence.
         </p>
       </article>
@@ -92,14 +80,14 @@
       <h2 class="section__heading">About me</h2>
       <p>
         I'm Erik Jan de Vries, an independent AI &amp; MLOps consultant based in the Netherlands.
-        With 15+ years of experience in data engineering, machine learning, and platform
-        architecture, I've helped teams across finance, energy, telecoms, and logistics move
-        from ML experiments to production-grade systems.
+        With 15+ years of experience across data engineering, machine learning, and platform
+        architecture, I've helped organisations in finance, energy, telecoms, and logistics
+        move from AI ambition to working systems in production.
       </p>
       <p>
-        I work with organisations that have valuable ML models but struggle to deploy, monitor,
-        or scale them reliably. My approach is hands-on, pragmatic, and focused on outcomes —
-        not on complexity for its own sake.
+        I work across two tracks: hands-on architecture and engineering of ML platforms and
+        Generative AI services, and strategic advisory on Data &amp; AI direction and capability.
+        My approach is pragmatic and outcome-focused — whether I'm writing code or advising leadership.
       </p>
       <a href="/about/" class="btn btn--secondary">More about me</a>
     </div>
@@ -108,10 +96,10 @@
 
 <section class="cta-section section">
   <div class="container cta-section__inner">
-    <h2 class="cta-section__heading">Ready to ship ML that stays shipped?</h2>
+    <h2 class="cta-section__heading">Ready to turn AI ambition into delivery?</h2>
     <p class="cta-section__body">
-      Let's talk about your project. I'm available for consulting engagements,
-      workshops, and advisory work.
+      Let's talk about your project.<br>
+      I'm available for consulting engagements, workshops, and advisory work.
     </p>
     <a href="/contact/" class="btn btn--primary">Get in touch</a>
   </div>

@@ -1,7 +1,7 @@
 ---
 title: "About"
-description: "MLOps Engineer and Architect with 15+ years of experience building ML systems in production."
-intro: "MLOps Engineer and Architect with 15+ years of experience designing, building, and operating machine learning platforms — from pipeline orchestration and CI/CD to model serving, monitoring, and infrastructure automation on Azure and GCP."
+description: "AI & MLOps Architect, Engineer, and Strategy Consultant with 15+ years of experience building ML systems in production."
+intro: "AI & MLOps Architect, Engineer, and Strategy Consultant with 15+ years of experience — designing and operating ML platforms on Azure and GCP, delivering Generative AI services, and developing Data & AI strategies that translate organisational ambition into a workable plan."
 highlights:
   - year: "2026"
     title: "MLOps engineering & architecture, on-premise"
