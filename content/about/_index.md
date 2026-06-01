@@ -4,9 +4,6 @@ description: "AI & MLOps Architect, Engineer, and Strategy Consultant with 15+ y
 intro: "AI & MLOps Architect, Engineer, and Strategy Consultant with 15+ years of experience — designing and operating ML platforms on Azure and GCP, delivering Generative AI services, and developing Data & AI strategies that translate organisational ambition into a workable plan."
 highlights:
   - year: "2026"
-    title: "Data & AI strategy"
-    client: "National construction company"
-  - year: "2026"
     title: "MLOps engineering & architecture, on-premise"
     client: "SWIFT"
   - year: "2025"
