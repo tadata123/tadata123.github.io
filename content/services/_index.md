@@ -1,8 +1,11 @@
 ---
 title: "Services"
-description: "End-to-end MLOps consulting — platform architecture, cloud delivery, and team enablement."
-intro: "End-to-end MLOps consulting — from platform architecture and cloud delivery to team enablement and Generative AI integration. Hands-on, pragmatic, and focused on outcomes."
+description: "AI & MLOps consulting — platform architecture, cloud delivery, team enablement, and Data & AI strategy."
+intro: "AI & MLOps consulting across two tracks: hands-on architecture and engineering of ML platforms, pipelines, and Generative AI services; and strategic advisory on Data & AI direction, capability, and roadmap. Pragmatic, outcome-focused, and grounded in production experience."
 services:
+  - title: "Data & AI Strategy"
+    icon: "strategy"
+    body: "Developing Data & AI strategies that are grounded in organisational reality — assessing current capabilities, defining a roadmap, aligning stakeholders, and translating ambition into a workable plan. Delivered as a structured engagement or embedded alongside a technical project."
   - title: "MLOps Platform Design"
     icon: "monitor"
     body: "Architecture and implementation of ML platforms on Azure ML and GCP Vertex AI — model registries, training pipelines, and serving infrastructure built to scale. Terraform-based IaC and RBAC from day one."
@@ -24,8 +27,10 @@ services:
 engagements:
   - title: "Hands-on delivery"
     body: "Embedded in your team as a senior engineer or architect — building the platform, writing the code, and shipping models alongside your data scientists."
+  - title: "Strategy & roadmap"
+    body: "A structured engagement to define your Data & AI direction — assessing current capabilities, identifying priorities, and producing a clear roadmap your leadership and technical teams can act on."
   - title: "Architecture & review"
-    body: "A structured deep dive into your existing MLOps setup — identifying gaps, risks, and quick wins, with a clear roadmap for where to go next."
+    body: "A focused deep dive into your existing setup — identifying gaps, risks, and quick wins, with actionable recommendations for where to go next."
   - title: "Workshops & training"
     body: "Hands-on sessions on Generative AI, MLOps best practices, and platform tooling — designed to accelerate adoption across technical and non-technical teams alike."
 ---
